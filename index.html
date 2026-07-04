@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>ایڈوانسڈ اے آئی اور ویب ڈیولپمنٹ کورس ہینڈ بک</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+            background-color: #ffffff;
+            color: #222222;
+            margin: 40px;
+            padding: 0;
+            line-height: 2.4; /* لائنوں کے درمیان مثالی فاصلہ تاکہ الفاظ اوپر نیچے نہ ٹکرائیں */
+            font-size: 13pt;
+            word-spacing: 5px; /* الفاظ کے درمیان واضح وقفہ تاکہ اوور رائیٹنگ نہ ہو */
+        }
+
+        /* ٹائٹل پیج کی سیٹنگ */
+        .title-page {
+            text-align: center;
+            padding: 40px 20px;
+            border: 4px double #0d47a1;
+            background-color: #fcfdfe;
+            margin-bottom: 50px;
+        }
+        
+        .title-page h1 {
+            font-size: 28pt;
+            color: #0d47a1;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        
+        .title-page h2 {
+            font-size: 20pt;
+            color: #1565c0;
+            margin-top: 0;
+            margin-bottom: 35px;
+            border-bottom: 2px solid #0d47a1;
+            padding-bottom: 20px;
+        }
+        
+        .meta-box {
+            margin: 30px auto;
+            width: 90%;
+            text-align: right;
+            background-color: #ffffff;
+            border-right: 6px solid #0d47a1;
+            padding: 20px 25px;
+        }
+        
+        .meta-box p {
+            margin: 15px 0;
+            font-size: 14pt;
+        }
+        
+        .meta-box strong {
+            color: #0d47a1;
+        }
+
+        .footer-banner {
+            margin-top: 50px;
+            font-size: 14pt;
+            color: #1565c0;
+            font-weight: bold;
+            background-color: #e3f2fd;
+            padding: 20px;
+            border-radius: 5px;
+            border: 1px solid #bbdefb;
+        }
+
+        /* مین ہیڈنگز */
+        h2.section-title {
+            color: #ffffff;
+            background-color: #0d47a1;
+            padding: 12px 20px;
+            font-size: 18pt;
+            margin-top: 50px;
+            margin-bottom: 25px;
+            border-radius: 4px;
+        }
+
+        h3.sub-title {
+            color: #1565c0;
+            font-size: 15pt;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e3f2fd;
+            padding-bottom: 8px;
+        }
+
+        p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .quote-box {
+            background-color: #f1f8ff;
+            border-right: 4px solid #2196f3;
+            padding: 18px 22px;
+            margin: 22px 0;
+            border-radius: 0 4px 4px 0;
+        }
+
+        /* مراحل کی ترتیب */
+        .step-block {
+            background-color: #fafafa;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        .step-header {
+            color: #e65100;
+            font-weight: bold;
+            font-size: 12pt;
+            margin-bottom: 8px;
+        }
+
+        .step-title {
+            color: #2e7d32;
+            font-weight: bold;
+            font-size: 14pt;
+            margin-bottom: 12px;
+        }
+
+        .screenshot-guide-box {
+            background-color: #fffde7;
+            border: 1px solid #fff59d;
+            color: #5d4037;
+            padding: 15px;
+            margin-top: 15px;
+            font-size: 12pt;
+            border-radius: 4px;
+        }
+        
+        .screenshot-title {
+            font-weight: bold;
+            color: #f57f17;
+            margin-bottom: 6px;
+        }
+
+        .math-container {
+            text-align: center;
+            margin: 25px 0;
+            font-size: 16pt;
+            background-color: #fff8f8;
+            padding: 18px;
+            border: 1px solid #ffcdd2;
+            border-radius: 4px;
+            direction: ltr;
+        }
+
+        ul {
+            padding-right: 25px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+        
+        code {
+            font-family: monospace;
+            background-color: #eee;
+            padding: 2px 6px;
+            border-radius: 3px;
+            direction: ltr;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ٹائٹل پیج -->
+    <div class="title-page">
+        <h1>ایڈوانسڈ اے آئی اور ویب ڈیولپمنٹ کورس</h1>
+        <h2>مکمل تعلیمی نوٹس و ہینڈ بک</h2>
+        
+        <div class="meta-box">
+            <p><strong>آئی ٹی انسٹرکٹر و نوٹس رائٹر:</strong> انجینئر ارشاد حسین شاہ (چیف کوآرڈینیٹر آئی ٹی سپورٹ کونسل)</p>
+            <p><strong>زیرِ سرپرستی:</strong> مخدوم سید محمد عامر شاہ نقوی البخاری</p>
+            <p><strong>عہدہ سرپرست:</strong> معاون و چیئرمین آئی ٹی سپورٹ کونسل بین الاقوامی تنظیم السادات</p>
+            <p><strong>رابطہ نمبر:</strong> 03191199789</p>
+            <p><strong>ادارہ:</strong> بین الاقوامی تنظیم السادات</p>
+        </div>
+        
+        <div class="footer-banner">
+            نوجوانوں کو بااختیار بنانے اور جدید ترین آئی ٹی سکھانے کا ایک انقلابی مشن
+        </div>
+    </div>
+
+    <!-- لیکچر 1 -->
+    <h2 class="section-title">لیکچر 1: آرٹیفیشل انٹیلیجنس (AI) کا تعارف اور بنیادی انجن</h2>
+    
+    <h3 class="sub-title">1. اے آئی (AI) کیا ہے؟ (سادہ الفاظ میں)</h3>
+    <p>آرٹیفیشل انٹیلیجنس (Artificial Intelligence) کا اردو ترجمہ <strong>"مصنوعی ذہانت"</strong> ہے۔</p>
+    <div class="quote-box">
+        <strong>روزمرہ کی سادہ مثال:</strong> عام طور پر ایک کمپیوٹر یا سافٹ ویئر ایک "فرمانبردار ملازم" کی طرح ہوتا ہے جسے آپ جو حکم دیں گے (مثلاً: پلس کا بٹن دبانے پر 2+2 کرو)، وہ صرف وہی کرے گا، اس سے زیادہ کچھ نہیں سوچ سکتا۔ لیکن اے آئی (AI) ایک "ذہین انسان" کی طرح کام کرتا ہے جو حالات کو دیکھ کر، پرانے تجربات سے سیکھ کر اور خود سے موازنہ کر کے فیصلہ کرنے کی صلاحیت رکھتا ہے۔
+    </div>
+    <p>اگر ہم کمپیوٹر کو مچھلی پکڑنا سکھا دیں تو وہ عام سافٹ ویئر ہے، لیکن اگر کمپیوٹر خود مچھلی کی اقسام دیکھ کر، پانی کے بہاؤ کو سمجھ کر اپنے شکار کا طریقہ بدلنا شروع کر دے، تو یہ اے آئی (مصنوعی ذہانت) کہلاتا ہے۔</p>
+
+    <h3 class="sub-title">2. اے آئی کا دماغ یا انجن کیسے بنتا ہے؟</h3>
+    <p>جیسے اللہ تعالیٰ نے انسان کا دماغ اربوں خلیوں (Neurons) سے ملا کر بنایا ہے جو آپس میں سگنل بھیجتے ہیں، بالکل اسی طرح اے آئی کا دماغ ریاضی کے فارمولوں اور کمپیوٹر کوڈنگ کی مدد سے بنایا جاتا ہے۔ اسے تکنیکی زبان میں <strong>"نیورل نیٹ ورک" (Neural Network)</strong> یا <strong>"ماڈل" (Model)</strong> کہتے ہیں۔</p>
+    <p>یہ انجن بنیادی طور پر تین بڑے حصوں پر کام کرتا ہے:</p>
+    <ul>
+        <li><strong>ان پٹ لیئر (Input Layer):</strong> یہ وہ حصہ ہے جہاں سے ہم معلومات (ڈیٹا) مشین کے اندر داخل کرتے ہیں۔</li>
+        <li><strong>ہڈن لیئر (Hidden Layer/Engine):</strong> یہ وہ اصل پوشیدہ دماغ ہے جہاں کمپیوٹر تمام فارمولے لگاتا ہے، غور و فکر کرتا ہے اور گہرائی میں جا کر پروسیسنگ کرتا ہے۔</li>
+        <li><strong>آؤٹ پٹ لیئر (Output Layer):</strong> تمام موازنے اور سوچ بچار کے بعد اے آئی یہاں سے اپنا حتمی جواب (صحیح نتیجہ) باہر نکالتا ہے۔</li>
+    </ul>
+
+    <h3 class="sub-title">3. اے آئی کو ٹرین (Train) کیسے کرتے ہیں؟</h3>
+    <p>جیسے کوئی بچہ دنیا میں آتا ہے تو اسے کچھ معلوم نہیں ہوتا، بالکل اسی طرح نیا اے آئی ماڈل بھی بالکل سادہ ہوتا ہے۔ اسے سکھانے اور عقل دینے کے عمل کو <strong>"ٹریننگ" (Training)</strong> کہتے ہیں۔</p>
+    <p><strong>سادہ مثال:</strong> اگر ہم نے اے آئی کو "آم" اور "سیب" کی پہچان سکھانی ہے، تو ہم اسے کمپیوٹر میں لاکھوں تصویریں اپلوڈ کر کے دیں گے۔ ہم اسے بتائیں گے کہ "یہ آم ہے کیونکہ یہ پیلا اور لمبوترا ہے" اور "یہ سیب ہے کیونکہ یہ گول اور سرخ ہے"۔ جب کمپیوٹر کا انجن ان لاکھوں تصویروں کا بار بار جائزہ لیتا ہے، تو وہ خود بخود ان کے درمیان فرق کو سمجھ جاتا ہے۔ اس صلاحیت کو <strong>مشین لرننگ (Machine Learning)</strong> کہتے ہیں۔</p>
+
+    <!-- لیکچر 2 -->
+    <h2 class="section-title">لیکچر 2: پرامپٹ انجینئرنگ (Prompt Engineering) کی دنیا</h2>
+    
+    <h3 class="sub-title">1. پرامپٹ (Prompt) کیا ہے اور اس کی اہمیت؟</h3>
+    <p>سادہ الفاظ میں، <strong>"پرامپٹ وہ سوال، ہدایت، کمانڈ یا جملہ ہے جو آپ کسی بھی اے آئی ٹول کو لکھ کر دیتے ہیں۔"</strong></p>
+    <p>اے آئی جتنا ہی طاقتور کیوں نہ ہو، اگر آپ اس سے صحیح طریقے سے بات نہیں کریں گے، تو وہ کبھی بھی اچھا جواب نہیں دے گا۔ پرامپٹ انجینئرنگ کا مطلب ہے: <strong>"اے آئی سے اپنی مرضی کا، سو فیصد درست اور بہترین جواب نکلوانے کا طریقہ اور فن سیکھنا۔"</strong></p>
+
+    <h3 class="sub-title">2. پرامپٹ کا جادوئی فارمولا</h3>
+    <p>اگر آپ چاہتے ہیں کہ اے آئی کسی بھی کوڈنگ کے بغیر آپ کو ایک ماہر کی طرح جواب دے، تو ہمیشہ اس جادوئی فارمولے کے تحت پرامپٹ لکھیں:</p>
+    
+    <div class="math-container">
+        Role + Context + Task + Constraint = Perfect Output
+    </div>
+
+    <ul>
+        <li><strong>کردار (Role):</strong> سب سے پہلے اے آئی کو کوئی ڈیوٹی یا سوانح دیں (مثلاً: "تم ایک سینئر آئی ٹی انسٹرکٹر ہو")۔</li>
+        <li><strong>پس منظر (Context):</strong> اسے بتائیں کہ مسئلہ کیا ہے (مثلاً: "میرے اسٹوڈنٹس بالکل نئے ہیں اور وہ اردو زبان میں کمپیوٹر سیکھ رہے ہیں")۔</li>
+    </ul>
+
+    <!-- لیکچر 3 -->
+    <h2 class="section-title">لیکچر 3: گٹ ہب (GitHub) اور ریپوزٹری کا تعارف</h2>
+    
+    <h3 class="sub-title">1. گٹ ہب (GitHub) کیا ہے؟ (سادہ مثال)</h3>
+    <p>تصور کریں کہ آپ ایک قیمتی کتاب لکھ رہے ہیں اور آپ کو ڈر ہے کہ کہیں آپ کا کمپیوٹر خراب نہ ہو جائے یا فائلیں گم نہ ہو جائیں۔ آپ اس کتاب کو انٹرنیٹ پر ایک "محفوظ کلاؤڈ لاکر" میں رکھ دیتے ہیں تاکہ دنیا کے کسی بھی کونے سے آپ اسے دیکھ سکیں۔</p>
+    <p><strong>Standard Definition:</strong> گٹ ہب دنیا بھر کے پروگرامرز کے لیے ایک ایسا ہی انٹرنیٹ لاکر ہے جہاں وہ اپنا کوڈ انٹرنیٹ پر محفوظ رکھتے ہیں۔</p>
+
+    <h3 class="sub-title">2. گٹ ہب پر اکاؤنٹ بنانے کا مرحلہ وار طریقہ</h3>
+    <div class="step-block">
+        <div class="step-header">مرحلہ 1</div>
+        <div class="step-title">گٹ ہب کی ویب سائٹ اوپن کریں</div>
+        <div>اپنے موبائل یا کمپیوٹر کے براؤزر میں <strong>github.com</strong> کھولیں۔ اسکرین پر دائیں جانب اوپر کونے میں ایک واضح بٹن نظر آئے گا جس پر <strong>Sign Up</strong> لکھا ہوگا۔ اس پر کلک کریں۔</div>
+        <div class="screenshot-guide-box">
+            <div class="screenshot-title">اسکرین گائیڈ:</div>
+            جب آپ یہ ویب سائٹ کھولیں گے، تو ہوم پیج پر اوپر دائیں طرف سیاہ مینو بار میں "Sign up" کا بٹن چمکتا ہوا نظر آئے گا۔
+        </div>
+    </div>
+
+    <!-- لیکچر 5 -->
+    <h2 class="section-title">لیکچر 5: گوگل اے آئی اسٹوڈیو (Google AI Studio) اور ذاتی اسسٹنٹ کی تیاری</h2>
+    
+    <h3 class="sub-title">1. ذاتی اے آئی اسسٹنٹ بنانے کا طریقہ (بغیر کوڈنگ)</h3>
+    <div class="step-block">
+        <div class="step-header">مرحلہ 1</div>
+        <div class="step-title">سسٹم انسٹرکشنز کا جادو (System Instructions)</div>
+        <div>اسکرین کے بالکل درمیان میں ایک بڑا ٹیکسٹ باکس نظر آئے گا جس پر "System Instructions" لکھا ہوگا۔ وہاں یہ سیدھی اردو لکھ دیں:<br><br>
+        <div style="background:#e0f7fa; padding:15px; border-radius:4px; font-weight:bold; border-right:3px solid #00acc1;">"تمہارا نام مارخور اے آئی (Markhor AI) ہے۔ تم انجینئر ارشاد حسین شاہ کے ذاتی اسسٹنٹ ہو۔ تم نے ہمیشہ اردو زبان میں انتہائی تمیز اور احترام سے جواب دینا ہے۔ تم آئی ٹی سپورٹ کونسل کے ممبر ہو۔"</div></div>
+        <div class="screenshot-guide-box">
+            <div class="screenshot-title">اسکرین گائیڈ:</div>
+            اس ٹیکسٹ ایریا کے اوپر ہلکے سرمئی رنگ میں "System Instructions" کی ہیڈنگ لکھی ہوتی ہے، وہاں یہ لکھنا ہے۔
+        </div>
+    </div>
+
+    <!-- اختتامی کلمات -->
+    <h3 class="sub-title" style="margin-top:40px; text-align:center; border:none; color:#2e7d32;">اختتامی کلمات برائے طلبہ</h3>
+    <p style="text-align:center; font-weight:bold; font-size:14pt;">ان تمام لیکچرز کی مکمل عملی پریکٹس کے بعد، اب آپ اس قابل ہو چکے ہیں کہ اپنا کوئی بھی ذاتی اے آئی اسسٹنٹ بنا کر اسے لائیو انٹرنیٹ پر لانچ کر سکیں۔</p>
+    <p style="text-align:center; color:#0d47a1; font-weight:bold; font-size:15pt;">آئی ٹی سپورٹ کونسل اور بین الاقوامی تنظیم السادات آپ کے روشن مستقبل کے لیے دعا گو ہے!</p>
+
+</body>
+</html>
